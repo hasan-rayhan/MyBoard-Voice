@@ -1,8 +1,8 @@
 # MyBoard Voice
 
-MyBoard কিবোর্ডের অফলাইন বাংলা ভয়েস টাইপিংয়ের ফাইল। এখান থেকে কিছু হাতে নামাতে হবে না: MyBoard-এর সেটিংসে **ভয়েস টাইপিং → নামান** চাপলে অ্যাপ নিজেই ফোনের উপযোগী ফাইলটি [Releases](../../releases) থেকে নিয়ে নেয়।
+MyBoard কিবোর্ডের অফলাইন বাংলা ভয়েস টাইপিংয়ের ফাইল। এখান থেকে কিছু হাতে নামাতে হবে না: MyBoard-এর সেটিংসে **ভয়েস টাইপিং → নামান** চাপলে অ্যাপ নিজেই ফোনের উপযোগী ফাইলটি `v1` ফোল্ডার থেকে নিয়ে নেয়।
 
-Files for offline Bangla voice typing in the MyBoard keyboard. The app downloads the one for the phone from the [releases](../../releases) when the user asks for it, and checks its SHA-256.
+Files for offline Bangla voice typing in the MyBoard keyboard. The app downloads the one for the phone from the folder `v1` when the user asks for it, and checks its SHA-256.
 
 | File | Phone |
 |---|---|
